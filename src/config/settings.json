@@ -1,0 +1,8 @@
+{
+    "settings": {
+        "amountUSDT": 0.2,
+        "tokenAmount": 0.3,
+        "intervalFrom": 3600,
+        "intervalTo": 8000
+    }
+}
